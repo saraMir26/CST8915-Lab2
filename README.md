@@ -1,7 +1,8 @@
-# CST8915 – Lab 2 Sara Mirzaei
+# CST8915 – Lab 2 – Sara Mirzaei
 
 ## Demo Video
 YouTube Link: https://youtu.be/utbMibCRP4Q
+
 
 ## Reflection Questions
 
